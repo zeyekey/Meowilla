@@ -67,7 +67,7 @@ Diese Unternehmen können Server in den USA und anderen Ländern nutzen. Für Ü
 
 ## 6. Deine Wahlmöglichkeiten
 
-- **Konto:** Du kannst ohne Anmeldung spielen. Zum Löschen deines Kontos nutze „Konto löschen“ in den Einstellungen des Spiels oder die [Seite für Datenanfragen](../data-request/#delete).
+- **Konto:** Du kannst ohne Anmeldung spielen. Zum Löschen deines Kontos nutze im Spiel Einstellungen → Konto → Konto löschen oder die [Seite für Datenanfragen](../data-request/#delete).
 - **Analyse:** Einstellungen → Datenschutz → Analyse. Diese eine Einstellung gilt für Spielanalyse und Absturzberichte. Wenn du sie ausschaltest, werden keine neuen Daten gesendet und die Analyse-ID des Geräts wird zurückgesetzt.
 - **Personalisierte Werbung:** Einstellungen → Datenschutz → Personalisierte Werbung. Sie ist standardmäßig aus, und ohne dein Einschalten gilt die Personalisierung nicht als erlaubt. In der EU/im EWR, im Vereinigten Königreich und in der Schweiz öffnet „Werbedatenschutz“ auf demselben Bildschirm das Einwilligungsformular erneut. Deine Antwort dort legt auch die Einstellung „Analyse“ fest, die du getrennt ändern kannst.
 - **Werbe-ID:** In den Android-Einstellungen unter Datenschutz → Werbung kannst du sie löschen oder zurücksetzen.
@@ -81,7 +81,7 @@ Je nach Wohnort hast du alle oder einige dieser Rechte: Auskunft, Berichtigung, 
 
 Nutze für eine Anfrage die [Seite für Datenanfragen](../data-request/) oder schreib an {% include email.html %}. Wir antworten kostenlos innerhalb von 30 Tagen.
 
-Dein Konto finden wir über die E-Mail-Adresse, mit der du dich anmeldest. Analysedaten sind nicht mit deinem Konto verknüpft, deshalb finden wir sie über den **Spielercode** unter Einstellungen → Datenschutz. Der Code erscheint, wenn du die Analyse erlaubt hast. Bei Bedarf bitten wir um weitere Angaben.
+Dein Konto finden wir über die E-Mail-Adresse, mit der du dich anmeldest, oder über den **Kontocode** unter Einstellungen → Konto. Analysedaten sind nicht mit deinem Konto verknüpft, deshalb finden wir sie über den **Spielercode** unter Einstellungen → Datenschutz. Der Code erscheint, wenn du die Analyse erlaubt hast. Bei Bedarf bitten wir um weitere Angaben.
 
 Können wir dir keine Daten zuordnen, sagen wir dir das.
 

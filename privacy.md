@@ -67,7 +67,7 @@ These companies may use servers in the United States and other countries. Transf
 
 ## 6. Your choices
 
-- **Account:** you can play without signing in. To delete your account, use Delete account in the game's settings or the [data request page](../data-request/#delete).
+- **Account:** you can play without signing in. To delete your account, use Settings → Account → Delete account in the game or the [data request page](../data-request/#delete).
 - **Analytics:** Settings → Privacy → Analytics. This one setting covers gameplay analytics and crash reports. When you turn it off, no new data is sent and the device's analytics ID is reset.
 - **Personalized ads:** Settings → Privacy → Ad personalization. It is off by default, and you are not treated as having agreed to personalization unless you turn it on. In the EU/EEA, the UK and Switzerland, "Ad privacy options" on the same screen reopens the consent form. Your answer in that form also sets the Analytics choice, which you can change separately.
 - **Advertising ID:** you can delete or reset it in Android settings under Privacy → Ads.
@@ -81,7 +81,7 @@ Depending on where you live, you have some or all of these rights: access, corre
 
 To make a request, use the [data request page](../data-request/) or write to {% include email.html %}. We answer free of charge within 30 days.
 
-We find your account by the email address you sign in with. Analytics records are not linked to your account, so we find them with the **player code** in Settings → Privacy. The code appears if you have allowed analytics. We may ask for more information if needed. If we cannot match any record to you, we will tell you so.
+We find your account by the email address you sign in with or by the **account code** in Settings → Account. Analytics records are not linked to your account, so we find them with the **player code** in Settings → Privacy. The code appears if you have allowed analytics. We may ask for more information if needed. If we cannot match any record to you, we will tell you so.
 
 If you are not satisfied with our answer, you can complain to your local data protection authority. In Türkiye this is the Personal Data Protection Board (KVKK), in Brazil the ANPD.
 

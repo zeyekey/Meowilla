@@ -67,7 +67,7 @@ Essas empresas podem usar servidores nos Estados Unidos e em outros países. As 
 
 ## 6. Suas escolhas
 
-- **Conta:** você pode jogar sem entrar. Para excluir sua conta, use Excluir conta nas configurações do jogo ou a [página de solicitação de dados](../data-request/#delete).
+- **Conta:** você pode jogar sem entrar. Para excluir sua conta, use Configurações → Conta → Excluir conta no jogo ou a [página de solicitação de dados](../data-request/#delete).
 - **Análise:** Configurações → Privacidade → Análise. Este único ajuste vale para a análise de jogo e os relatórios de falhas. Ao desativar, nenhum dado novo é enviado e o ID de análise do aparelho é redefinido.
 - **Anúncios personalizados:** Configurações → Privacidade → Anúncios personalizados. Vem desativado, e você só é considerado como tendo aceitado a personalização se ativar. Na UE/EEE, no Reino Unido e na Suíça, "Privacidade de anúncios" na mesma tela reabre o formulário de consentimento. Sua resposta nesse formulário também define a opção de Análise, que você pode mudar separadamente.
 - **ID de publicidade:** você pode excluir ou redefinir nas configurações do Android, em Privacidade → Anúncios.
@@ -81,7 +81,7 @@ Dependendo de onde você mora, você tem todos ou alguns destes direitos: acesso
 
 Para fazer uma solicitação, use a [página de solicitação de dados](../data-request/) ou escreva para {% include email.html %}. Respondemos de graça em até 30 dias.
 
-Encontramos sua conta pelo e-mail que você usa para entrar. Os registros de análise não são ligados à sua conta, então os encontramos pelo **código do jogador** em Configurações → Privacidade. O código aparece se você permitiu a análise. Se necessário, podemos pedir mais informações.
+Encontramos sua conta pelo e-mail que você usa para entrar ou pelo **código da conta** em Configurações → Conta. Os registros de análise não são ligados à sua conta, então os encontramos pelo **código do jogador** em Configurações → Privacidade. O código aparece se você permitiu a análise. Se necessário, podemos pedir mais informações.
 
 Se não conseguirmos ligar nenhum registro a você, avisaremos.
 

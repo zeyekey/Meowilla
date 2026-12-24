@@ -8,13 +8,13 @@ Esta página es para quienes quieren ver o borrar sus datos en Meowilla, un jueg
 
 ## Elimina tu cuenta y tus datos {#delete}
 
-**En el juego:** abre Ajustes, luego tu cuenta, y elige Eliminar cuenta. Se eliminan tu cuenta y la copia en línea de tu progreso. La partida de tu teléfono se queda hasta que quites el juego o sus datos.
+**En el juego:** ve a Ajustes → Cuenta → Eliminar cuenta. Para confirmarlo, inicias sesión una vez más. Se eliminan tu cuenta y la copia en línea de tu progreso. La partida de tu teléfono se queda hasta que quites el juego o sus datos.
 
 **Sin el juego:** escribe a {% include email.html %} con el asunto «Borrado de datos de Meowilla». No necesitas volver a instalar nada.
 
 - **Si iniciaste sesión con Google,** escribe desde el correo con el que iniciaste sesión.
-- **Si iniciaste sesión con Apple,** indícalo y dinos aproximadamente cuándo lo hiciste por primera vez y a qué nivel llegaste. Apple no nos da tu correo, así que lo necesitamos para encontrar tu cuenta.
-- **Para borrar también los datos de análisis,** añade tu código de jugador. En Ajustes → Privacidad, tócalo para copiarlo. Cópialo antes de desinstalar el juego; cambia al volver a instalarlo. Si nunca permitiste el análisis, no aparece ningún código.
+- **Si iniciaste sesión con Apple,** envía tu código de cuenta. En Ajustes → Cuenta, tócalo para copiarlo. Apple no nos da tu correo. Si ya no tienes el juego o el código, dinos aproximadamente cuándo iniciaste sesión por primera vez y a qué nivel llegaste, y buscaremos tu cuenta.
+- **Para borrar también los datos de análisis,** añade tu código de jugador, que es distinto del código de cuenta. En Ajustes → Privacidad, tócalo para copiarlo. Cópialo antes de desinstalar el juego; cambia al volver a instalarlo. Si nunca permitiste el análisis, no aparece ningún código.
 
 Qué pasa con tus datos:
 
@@ -34,7 +34,7 @@ El borrado no se puede deshacer. No envíes documentos de identidad, contraseña
 
 Escribe a {% include email.html %} con el asunto «Solicitud de datos de Meowilla» e indica que quieres una copia de tus datos. Incluye:
 
-- El correo con el que inicias sesión, si tienes cuenta
+- Si tienes cuenta: el correo con el que inicias sesión o tu código de cuenta de Ajustes → Cuenta
 - **Tu código de jugador:** en Ajustes → Privacidad, tócalo para copiarlo. Si nunca permitiste el análisis, no aparece ningún código; basta con que nos lo digas
 - El número de pedido de la tienda, si se trata de una compra (en Google Play empieza por `GPA.`)
 

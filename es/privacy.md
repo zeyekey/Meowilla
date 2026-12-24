@@ -67,7 +67,7 @@ Estas empresas pueden usar servidores en Estados Unidos y otros países. Las tra
 
 ## 6. Tus opciones
 
-- **Cuenta:** puedes jugar sin iniciar sesión. Para eliminar tu cuenta, usa Eliminar cuenta en los ajustes del juego o la [página de solicitud de datos](../data-request/#delete).
+- **Cuenta:** puedes jugar sin iniciar sesión. Para eliminar tu cuenta, usa Ajustes → Cuenta → Eliminar cuenta en el juego o la [página de solicitud de datos](../data-request/#delete).
 - **Análisis:** Ajustes → Privacidad → Análisis. Este único ajuste abarca el análisis de juego y los informes de fallos. Al desactivarlo no se envían datos nuevos y se restablece el ID de análisis del dispositivo.
 - **Anuncios personalizados:** Ajustes → Privacidad → Anuncios personalizados. Está desactivado de forma predeterminada y no se considera que hayas aceptado la personalización si no lo activas. En la UE/EEE, el Reino Unido y Suiza, «Privacidad de anuncios» en la misma pantalla vuelve a abrir el formulario de consentimiento. Tu respuesta en ese formulario también fija la opción de Análisis, que puedes cambiar por separado.
 - **ID de publicidad:** puedes eliminarlo o restablecerlo en los ajustes de Android, en Privacidad → Anuncios.
@@ -81,7 +81,7 @@ Según dónde vivas, tienes todos o algunos de estos derechos: acceso, rectifica
 
 Para hacer una solicitud, usa la [página de solicitud de datos](../data-request/) o escribe a {% include email.html %}. Respondemos gratis en un plazo de 30 días.
 
-Encontramos tu cuenta por el correo con el que inicias sesión. Los registros de análisis no están vinculados a tu cuenta, así que los encontramos con el **código de jugador** de Ajustes → Privacidad. El código aparece si has permitido el análisis. Si hace falta, podemos pedirte más información.
+Encontramos tu cuenta por el correo con el que inicias sesión o por el **código de cuenta** de Ajustes → Cuenta. Los registros de análisis no están vinculados a tu cuenta, así que los encontramos con el **código de jugador** de Ajustes → Privacidad. El código aparece si has permitido el análisis. Si hace falta, podemos pedirte más información.
 
 Si no podemos vincular ningún registro contigo, te lo diremos.
 

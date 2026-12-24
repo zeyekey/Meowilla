@@ -8,13 +8,13 @@ This page is for players who want to see or delete their data in Meowilla, a gam
 
 ## Delete your account and data {#delete}
 
-**In the game:** open Settings, then your account, and choose Delete account. This deletes your account and the online copy of your progress. The save on your phone stays until you remove the game or its data.
+**In the game:** go to Settings → Account → Delete account. You sign in once more to confirm. This deletes your account and the online copy of your progress. The save on your phone stays until you remove the game or its data.
 
 **Without the game:** write to {% include email.html %} with the subject "Meowilla data deletion". You do not need to reinstall anything.
 
 - **If you signed in with Google,** write from the email address you signed in with.
-- **If you signed in with Apple,** say so and tell us roughly when you first signed in and which level you reached. Apple does not give us your email address, so we need this to find your account.
-- **To delete analytics data too,** add your player code. In Settings → Privacy, tap it to copy. Copy it before you uninstall the game; it changes when you reinstall. No code is shown if you never allowed analytics.
+- **If you signed in with Apple,** send your account code. In Settings → Account, tap it to copy. Apple does not give us your email address. If you no longer have the game or the code, tell us roughly when you first signed in and which level you reached, and we will look for your account.
+- **To delete analytics data too,** add your player code, which is different from the account code. In Settings → Privacy, tap it to copy. Copy it before you uninstall the game; it changes when you reinstall. No code is shown if you never allowed analytics.
 
 What happens to your data:
 
@@ -34,7 +34,7 @@ Deletion cannot be undone. Do not send an identity document, password or card de
 
 Write to {% include email.html %} with the subject "Meowilla data request" and say that you want a copy of your data. Include:
 
-- The email address you sign in with, if you have an account
+- If you have an account: the email address you sign in with, or your account code from Settings → Account
 - **Your player code:** in Settings → Privacy, tap it to copy. No code is shown if you never allowed analytics; just tell us so
 - Your store order number if this is about a purchase (on Google Play it starts with `GPA.`)
 

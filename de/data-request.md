@@ -8,13 +8,13 @@ Diese Seite ist für alle, die ihre Daten in Meowilla, einem Spiel von Porsuk Ga
 
 ## Konto und Daten löschen {#delete}
 
-**Im Spiel:** Öffne die Einstellungen, dann dein Konto, und wähle „Konto löschen“. Damit werden dein Konto und die Online-Kopie deines Fortschritts gelöscht. Der Spielstand auf deinem Handy bleibt, bis du das Spiel oder seine Daten entfernst.
+**Im Spiel:** Wähle Einstellungen → Konto → Konto löschen. Zur Bestätigung meldest du dich noch einmal an. Damit werden dein Konto und die Online-Kopie deines Fortschritts gelöscht. Der Spielstand auf deinem Handy bleibt, bis du das Spiel oder seine Daten entfernst.
 
 **Ohne das Spiel:** Schreib an {% include email.html %} mit dem Betreff „Meowilla Datenlöschung“. Du musst nichts neu installieren.
 
 - **Wenn du dich mit Google angemeldet hast,** schreib von der E-Mail-Adresse, mit der du dich angemeldet hast.
-- **Wenn du dich mit Apple angemeldet hast,** sag uns das und nenne ungefähr, wann du dich zum ersten Mal angemeldet hast und welches Level du erreicht hast. Apple teilt uns deine E-Mail-Adresse nicht mit, deshalb brauchen wir das, um dein Konto zu finden.
-- **Um auch Analysedaten zu löschen,** gib deinen Spielercode an. Tippe ihn unter Einstellungen → Datenschutz an, um ihn zu kopieren. Kopiere ihn, bevor du das Spiel deinstallierst; nach einer Neuinstallation ist er anders. Hast du die Analyse nie erlaubt, wird kein Code angezeigt.
+- **Wenn du dich mit Apple angemeldet hast,** sende uns deinen Kontocode. Tippe ihn unter Einstellungen → Konto an, um ihn zu kopieren. Apple teilt uns deine E-Mail-Adresse nicht mit. Hast du das Spiel oder den Code nicht mehr, nenne ungefähr, wann du dich zum ersten Mal angemeldet hast und welches Level du erreicht hast, und wir suchen dein Konto.
+- **Um auch Analysedaten zu löschen,** gib deinen Spielercode an, der sich vom Kontocode unterscheidet. Tippe ihn unter Einstellungen → Datenschutz an, um ihn zu kopieren. Kopiere ihn, bevor du das Spiel deinstallierst; nach einer Neuinstallation ist er anders. Hast du die Analyse nie erlaubt, wird kein Code angezeigt.
 
 Was mit deinen Daten passiert:
 
@@ -34,7 +34,7 @@ Die Löschung lässt sich nicht rückgängig machen. Sende keine Ausweise, Passw
 
 Schreib an {% include email.html %} mit dem Betreff „Meowilla Datenanfrage“ und teile uns mit, dass du eine Kopie deiner Daten möchtest. Gib Folgendes an:
 
-- Die E-Mail-Adresse, mit der du dich anmeldest, falls du ein Konto hast
+- Falls du ein Konto hast: die E-Mail-Adresse, mit der du dich anmeldest, oder deinen Kontocode unter Einstellungen → Konto
 - **Deinen Spielercode:** Tippe ihn unter Einstellungen → Datenschutz an, um ihn zu kopieren. Hast du die Analyse nie erlaubt, wird kein Code angezeigt; schreib uns das einfach
 - Die Bestellnummer aus dem Store, wenn es um einen Kauf geht (bei Google Play beginnt sie mit `GPA.`)
 

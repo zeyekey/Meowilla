@@ -67,7 +67,7 @@ Bu şirketlerin sunucuları ABD ve başka ülkelerde olabilir. Yurt dışına ak
 
 ## 6. Tercihlerin
 
-- **Hesap:** Giriş yapmadan oynayabilirsin. Hesabını silmek için oyunun ayarlarındaki Hesabı sil seçeneğini veya [veri isteme ve silme sayfasını](../data-request/#delete) kullan.
+- **Hesap:** Giriş yapmadan oynayabilirsin. Hesabını silmek için oyunda Ayarlar → Hesap → Hesabı sil seçeneğini veya [veri isteme ve silme sayfasını](../data-request/#delete) kullan.
 - **Analiz:** Ayarlar → Gizlilik → Analiz. Oynanış analizi ve çökme raporları için tek ayardır. Kapatınca yeni veri gönderilmez ve cihazın analiz kimliği sıfırlanır.
 - **Kişiselleştirilmiş reklam:** Ayarlar → Gizlilik → Reklam kişiselleştirme. Kapalı gelir, sen açmadıkça kişiselleştirme için izin vermiş sayılmazsın. AB/AEA, Birleşik Krallık ve İsviçre'de aynı ekrandaki "Reklam gizlilik seçenekleri" rıza formunu yeniden açar. Bu formdaki yanıtın Analiz tercihini de belirler; onu ayrıca değiştirebilirsin.
 - **Reklam kimliği:** Android ayarlarında Gizlilik → Reklamlar bölümünden silebilir veya sıfırlayabilirsin.
@@ -81,7 +81,7 @@ Yaşadığın yere göre verilerine erişme, düzeltme, silme, işlemeyi kısıt
 
 Başvuru yolu: [Veri isteme ve silme sayfası](../data-request/) veya {% include email.html %}. En geç 30 gün içinde ücretsiz yanıtlarız.
 
-Hesabını giriş yaptığın e-posta adresiyle buluruz. Analiz kayıtları hesabına bağlı değildir; onları Ayarlar → Gizlilik'teki **oyuncu koduyla** buluruz. Kod, analize izin verdiysen görünür. Gerekirse ek bilgi isteyebiliriz. Kaydı seninle eşleştiremezsek bunu sana söyleriz.
+Hesabını giriş yaptığın e-posta adresiyle veya Ayarlar → Hesap'taki **hesap koduyla** buluruz. Analiz kayıtları hesabına bağlı değildir; onları Ayarlar → Gizlilik'teki **oyuncu koduyla** buluruz. Kod, analize izin verdiysen görünür. Gerekirse ek bilgi isteyebiliriz. Kaydı seninle eşleştiremezsek bunu sana söyleriz.
 
 Yanıtımızdan memnun kalmazsan Türkiye'de Kişisel Verileri Koruma Kurulu'na, Brezilya'da ANPD'ye, başka ülkelerde yerel veri koruma kurumuna şikâyet edebilirsin.
 
