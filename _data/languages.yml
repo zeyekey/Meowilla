@@ -1,0 +1,5 @@
+- { code: en, prefix: "", name: English, home: Home, privacy: Privacy Policy, data: Data access and deletion, terms: Terms of Use, menu: Pages, languages: Languages }
+- { code: tr, prefix: /tr, name: Türkçe, home: Ana sayfa, privacy: Gizlilik Politikası, data: Veri isteme ve silme, terms: Kullanım Koşulları, menu: Sayfalar, languages: Diller }
+- { code: es, prefix: /es, name: Español, home: Inicio, privacy: Política de privacidad, data: Solicitar o borrar datos, terms: Condiciones de uso, menu: Páginas, languages: Idiomas }
+- { code: pt-BR, prefix: /pt-BR, name: Português (Brasil), home: Início, privacy: Política de Privacidade, data: Solicitar ou excluir dados, terms: Termos de Uso, menu: Páginas, languages: Idiomas }
+- { code: de, prefix: /de, name: Deutsch, home: Startseite, privacy: Datenschutzerklärung, data: Daten anfordern oder löschen, terms: Nutzungsbedingungen, menu: Seiten, languages: Sprachen }

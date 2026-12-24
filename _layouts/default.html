@@ -1,0 +1,41 @@
+{%- assign current = site.data.languages | where: "code", page.lang | first -%}
+{%- assign slug = page.url | remove_first: current.prefix -%}
+{%- assign details = site.legal_name | append: site.address | append: site.contact_email | append: site.effective_date -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }}</title>
+  {%- for language in site.data.languages %}
+  <link rel="alternate" hreflang="{{ language.code }}" href="{{ language.prefix | append: slug | absolute_url }}">
+  {%- endfor %}
+  <link rel="alternate" hreflang="x-default" href="{{ slug | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ current.prefix | append: '/' | relative_url }}">Meowilla</a>
+    <nav aria-label="{{ current.languages }}">
+      {%- for language in site.data.languages %}
+      <a href="{{ language.prefix | append: slug | relative_url }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.code == page.lang %} aria-current="true"{% endif %}>{{ language.name }}</a>
+      {%- endfor %}
+    </nav>
+  </header>
+  {%- if details contains "[" %}
+  <p class="draft" lang="en">Draft: the details in [square brackets] are not filled in yet.</p>
+  {%- endif %}
+  <main>
+{{ content }}
+  </main>
+  <footer>
+    <nav aria-label="{{ current.menu }}">
+      <a href="{{ current.prefix | append: '/' | relative_url }}">{{ current.home }}</a>
+      <a href="{{ current.prefix | append: '/privacy/' | relative_url }}">{{ current.privacy }}</a>
+      <a href="{{ current.prefix | append: '/data-request/' | relative_url }}">{{ current.data }}</a>
+      <a href="{{ current.prefix | append: '/terms/' | relative_url }}">{{ current.terms }}</a>
+    </nav>
+    <p>© Porsuk Games</p>
+  </footer>
+</body>
+</html>

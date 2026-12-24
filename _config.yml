@@ -1,0 +1,24 @@
+title: Meowilla
+description: Meowilla by Porsuk Games
+
+# Shown publicly on every page. While any value is still in [square brackets],
+# every page shows a "draft" notice.
+legal_name: "[LEGAL NAME]"
+address: "[ADDRESS]"
+contact_email: "[CONTACT EMAIL]"
+effective_date: "[EFFECTIVE DATE]" # YYYY-MM-DD
+
+exclude:
+  - README.md
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, lang: en }
+  - scope: { path: "tr" }
+    values: { lang: tr }
+  - scope: { path: "es" }
+    values: { lang: es }
+  - scope: { path: "pt-BR" }
+    values: { lang: pt-BR }
+  - scope: { path: "de" }
+    values: { lang: de }
