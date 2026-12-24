@@ -16,8 +16,8 @@ Para cualquier consulta sobre privacidad: {% include email.html %}
 
 ## 2. En resumen
 
-- No hay cuentas. No te pedimos tu nombre, correo ni teléfono.
-- Tu progreso se guarda en tu teléfono. No tenemos servidor propio.
+- Puedes jugar sin cuenta. Iniciar sesión con Google o Apple es opcional y guarda una copia de tu progreso en línea.
+- Sin cuenta, tu progreso se queda en tu teléfono.
 - Solo recopilamos análisis de juego e informes de fallos si lo permites. Puedes desactivarlo cuando quieras en Ajustes → Privacidad.
 - El juego tiene anuncios y compras opcionales. Las empresas que los ofrecen tratan los datos indicados abajo.
 - No vendemos tus datos por dinero.
@@ -26,8 +26,9 @@ Para cualquier consulta sobre privacidad: {% include email.html %}
 
 | Datos | Finalidad | Base jurídica |
 | --- | --- | --- |
-| **Partida guardada:** nivel, estrellas, monedas, vidas, potenciadores, ajustes, registro de artículos comprados | Conservar tu progreso. Se queda en tu dispositivo y no se nos envía. Si la copia de seguridad de Android está activada, puede incluirse en la copia de tu cuenta de Google | Ejecución de un contrato |
-| **Análisis de juego** (solo si lo permites): niveles jugados, resultado, duración, movimientos, uso de monedas y potenciadores, pantallas visitadas, pasos de anuncios y compras, red publicitaria e ingresos por anuncios, grupos generales como rango de gasto, anuncios vistos y días desde la instalación, versión de la app, plataforma, país según tu configuración regional, clase de memoria del dispositivo, ID de instancia de la app | Ajustar la dificultad, encontrar errores y puntos donde los jugadores se atascan | Consentimiento |
+| **Partida guardada:** nivel, estrellas, monedas, vidas, potenciadores, ajustes, registro de artículos comprados | Conservar tu progreso. Se queda en tu dispositivo salvo que inicies sesión. Si la copia de seguridad de Android está activada, puede incluirse en la copia de tu cuenta de Google | Ejecución de un contrato |
+| **Cuenta** (solo si inicias sesión): método de inicio de sesión, ID de usuario y una copia de tu partida, con niveles, monedas, potenciadores, decoraciones, álbum e ID de transacción de las compras. Con Google, también tu correo electrónico, tu nombre y la dirección de tu foto de perfil. Dirección IP e información del dispositivo al iniciar sesión | Iniciar tu sesión, conservar tu progreso si cambias de dispositivo, proteger las cuentas contra abusos | Ejecución de un contrato; interés legítimo para la seguridad |
+| **Análisis de juego** (solo si lo permites): niveles jugados, resultado, duración, progreso en el nivel, tiempo restante, movimientos y su orden, acciones deshechas, tiempo extra, uso de monedas y potenciadores, pantallas visitadas, pasos de anuncios y compras, red publicitaria e ingresos por anuncios, grupos generales como rango de gasto, anuncios vistos y días desde la instalación, versión de la app, plataforma, país según tu configuración regional, clase de memoria del dispositivo, ID de instancia de la app | Ajustar la dificultad, encontrar errores y puntos donde los jugadores se atascan | Consentimiento |
 | **Informes de fallos** (solo si lo permites): traza del error, estado de la app en ese momento, modelo del dispositivo, sistema operativo, un ID de instalación aleatorio | Encontrar y corregir fallos | Consentimiento |
 | **Configuración remota:** código de país e idioma, zona horaria, versión del sistema operativo y de la app, ID de instalación | Cambiar ajustes del juego sin publicar una actualización | Interés legítimo |
 | **Compras:** producto, precio, moneda, ID de transacción, recibo, identificadores del dispositivo y de la app, modelo del dispositivo, sistema operativo, idioma, país deducido de la dirección IP | Entregar lo que compraste, prevenir el fraude, restaurar compras | Ejecución de un contrato |
@@ -40,11 +41,12 @@ Nunca vemos los datos de tu tarjeta; el pago lo gestiona Google Play o Apple. No
 
 | Empresa | Función | Política |
 | --- | --- | --- |
-| Google (Firebase Analytics, Crashlytics, Remote Config) | Análisis, informes de fallos, configuración remota | [Privacidad de Firebase](https://firebase.google.com/support/privacy) |
+| Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Análisis y almacenamiento y consulta de sus datos, informes de fallos, configuración remota | [Privacidad de Firebase](https://firebase.google.com/support/privacy) |
 | Google (Google Play, formulario de consentimiento de anuncios) | Pagos, recogida de tu elección de consentimiento | [Privacidad de Google](https://policies.google.com/privacy) |
+| Google (inicio de sesión con Google, Firebase Authentication, Realtime Database) | Inicio de sesión y copia en línea de tu progreso, solo si inicias sesión. Firebase Authentication trata los datos en Estados Unidos | [Privacidad de Firebase](https://firebase.google.com/support/privacy) |
 | AppLovin (MAX) | Mostrar y medir anuncios. AppLovin también puede compartir datos con sus propios socios publicitarios | [Privacidad de AppLovin](https://legal.applovin.com/privacy/) |
 | Unity (Unity In-App Purchasing) | Infraestructura de compras y su análisis | [Privacidad de Unity](https://unity.com/legal/privacy-policy) |
-| Apple (versión para iOS) | Pagos | [Privacidad de Apple](https://www.apple.com/legal/privacy/) |
+| Apple | Inicio de sesión con Apple, solo si lo usas; pagos en la versión para iOS | [Privacidad de Apple](https://www.apple.com/legal/privacy/) |
 
 También compartimos datos con las autoridades cuando la ley lo exige. Si el juego se transfiere a otra empresa, los datos pasan con las protecciones de esta política y lo anunciaremos antes.
 
@@ -55,6 +57,7 @@ Estas empresas pueden usar servidores en Estados Unidos y otros países. Las tra
 | Datos | Plazo |
 | --- | --- |
 | Partida guardada | En tu dispositivo hasta que elimines el juego o sus datos |
+| Cuenta y partida en línea | Hasta que elimines tu cuenta. Google borra los datos de inicio de sesión de sus copias de seguridad en un máximo de 180 días y conserva las direcciones IP de inicio de sesión unas semanas |
 | Análisis de juego | Hasta 14 meses |
 | Informes de fallos | 90 días |
 | ID de instalación de Firebase | Se elimina de los sistemas de Google en un máximo de 180 días desde que pedimos su borrado |
@@ -64,6 +67,7 @@ Estas empresas pueden usar servidores en Estados Unidos y otros países. Las tra
 
 ## 6. Tus opciones
 
+- **Cuenta:** puedes jugar sin iniciar sesión. Para eliminar tu cuenta, usa Eliminar cuenta en los ajustes del juego o la [página de solicitud de datos](../data-request/#delete).
 - **Análisis:** Ajustes → Privacidad → Análisis. Este único ajuste abarca el análisis de juego y los informes de fallos. Al desactivarlo no se envían datos nuevos y se restablece el ID de análisis del dispositivo.
 - **Anuncios personalizados:** Ajustes → Privacidad → Anuncios personalizados. Está desactivado de forma predeterminada y no se considera que hayas aceptado la personalización si no lo activas. En la UE/EEE, el Reino Unido y Suiza, «Privacidad de anuncios» en la misma pantalla vuelve a abrir el formulario de consentimiento. Tu respuesta en ese formulario también fija la opción de Análisis, que puedes cambiar por separado.
 - **ID de publicidad:** puedes eliminarlo o restablecerlo en los ajustes de Android, en Privacidad → Anuncios.
@@ -77,7 +81,7 @@ Según dónde vivas, tienes todos o algunos de estos derechos: acceso, rectifica
 
 Para hacer una solicitud, usa la [página de solicitud de datos](../data-request/) o escribe a {% include email.html %}. Respondemos gratis en un plazo de 30 días.
 
-El juego no tiene cuentas, así que encontramos tus registros de análisis con el **código de jugador** de Ajustes → Privacidad. El código aparece si has permitido el análisis. Si hace falta, podemos pedirte más información.
+Encontramos tu cuenta por el correo con el que inicias sesión. Los registros de análisis no están vinculados a tu cuenta, así que los encontramos con el **código de jugador** de Ajustes → Privacidad. El código aparece si has permitido el análisis. Si hace falta, podemos pedirte más información.
 
 Si no podemos vincular ningún registro contigo, te lo diremos.
 

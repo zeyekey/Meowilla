@@ -20,7 +20,7 @@ Oyun 13 yaş ve üzeri içindir. Yaşadığın yerde henüz reşit değilsen bu 
 
 Pati Altını, güçlendiriciler, canlar, dekorlar ve benzeri öğeler yalnızca oyunun içinde işe yarar. Bunları oyunda kullanma hakkı edinirsin. Nakit değerleri yoktur; paraya çevrilemez, satılamaz veya başkasına devredilemez.
 
-İlerlemen ve öğelerin bizim bir sunucumuzda değil, cihazında saklanır. Oyunu kaldırır, verilerini temizler veya cihaz değiştirirsen kaybolabilirler ve bunları geri getiremeyebiliriz.
+İlerlemen ve öğelerin cihazında saklanır. Giriş yaparsan bir kopyası hesabında da tutulur. Hesapsız oynarken oyunu kaldırır, verilerini temizler veya cihaz değiştirirsen kaybolabilirler ve bunları geri getiremeyebiliriz. Hesabını silmek internetteki kopyayı da siler.
 
 ## 4. Satın alma
 

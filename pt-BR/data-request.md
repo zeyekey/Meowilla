@@ -6,6 +6,24 @@ permalink: /pt-BR/data-request/
 
 Esta página é para quem quer ver ou excluir seus dados no Meowilla, um jogo da Porsuk Games. A [Política de Privacidade](../privacy/) explica quais dados são tratados e por quê.
 
+## Exclua sua conta e seus dados {#delete}
+
+**No jogo:** abra Configurações, depois sua conta, e escolha Excluir conta. Isso exclui sua conta e a cópia on-line do seu progresso. O jogo salvo no celular fica até você remover o jogo ou os dados dele.
+
+**Sem o jogo:** escreva para {% include email.html %} com o assunto "Exclusão de dados do Meowilla". Você não precisa reinstalar nada.
+
+- **Se você entrou com o Google,** escreva do e-mail que usou para entrar.
+- **Se você entrou com a Apple,** avise e diga mais ou menos quando entrou pela primeira vez e a que fase chegou. A Apple não nos informa seu e-mail, então precisamos disso para encontrar sua conta.
+- **Para excluir também os dados de análise,** inclua seu código do jogador. Em Configurações → Privacidade, toque nele para copiar. Copie antes de desinstalar o jogo; ele muda quando você reinstala. Se você nunca permitiu a análise, nenhum código aparece.
+
+O que acontece com seus dados:
+
+- **Excluímos:** sua conta (e-mail, nome, endereço da foto de perfil, ID de usuário), a cópia on-line do seu progresso, os registros de análise que conseguirmos identificar como seus e nossas mensagens com você.
+- **Guardamos:** registros fiscais e de pagamento, pelo tempo que a lei exigir.
+- **Excluídos automaticamente:** relatórios de falhas, após 90 dias. O Google remove os dados de login dos backups em até 180 dias.
+
+A exclusão não pode ser desfeita. Não envie documento de identidade, senha nem dados de cartão.
+
 ## O que você pode fazer agora {#self-service}
 
 1. **Interromper novos dados de análise e relatórios de falhas:** desative Configurações → Privacidade → Análise no jogo.
@@ -16,19 +34,10 @@ Esta página é para quem quer ver ou excluir seus dados no Meowilla, um jogo da
 
 Escreva para {% include email.html %} com o assunto "Solicitação de dados do Meowilla" e diga que quer uma cópia dos seus dados. Inclua:
 
+- O e-mail que você usa para entrar, se tiver conta
 - **Seu código do jogador:** em Configurações → Privacidade, toque nele para copiar. Se você nunca permitiu a análise, nenhum código aparece; basta nos avisar
 - O número do pedido na loja, se for sobre uma compra (no Google Play, começa com `GPA.`)
 
-## Peça a exclusão dos seus dados {#delete}
-
-Escreva para o mesmo endereço com o assunto "Exclusão de dados do Meowilla" e inclua as mesmas informações. **Copie o código do jogador antes de desinstalar o jogo;** ele muda quando você reinstala.
-
-- **Excluímos:** os registros de análise que conseguirmos identificar como seus e nossas mensagens com você.
-- **Guardamos:** registros fiscais e de pagamento, pelo tempo que a lei exigir.
-- **Excluídos automaticamente:** relatórios de falhas, após 90 dias.
-
-Não envie documento de identidade, senha nem dados de cartão.
-
 ## O que acontece depois {#next}
 
-Respondemos de graça em até 30 dias. O jogo não tem contas; se não conseguirmos ligar nenhum registro a você, avisaremos.
+Respondemos de graça em até 30 dias. Se não conseguirmos ligar nenhuma conta ou registro a você, avisaremos.

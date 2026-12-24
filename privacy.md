@@ -16,8 +16,8 @@ For any privacy question: {% include email.html %}
 
 ## 2. In short
 
-- There are no accounts. We do not ask for your name, email or phone number.
-- Your progress is stored on your phone. We do not run a server.
+- You can play without an account. Signing in with Google or Apple is optional and keeps a copy of your progress online.
+- Without an account, your progress stays on your phone.
 - We collect gameplay analytics and crash reports only if you allow it. You can turn it off at any time in Settings → Privacy.
 - The game has ads and optional purchases. The companies that provide them process the data listed below.
 - We do not sell your data for money.
@@ -26,8 +26,9 @@ For any privacy question: {% include email.html %}
 
 | Data | Purpose | Legal basis |
 | --- | --- | --- |
-| **Save data:** level, stars, coins, lives, boosters, settings, record of purchased items | Keeping your progress. It stays on your device and is not sent to us. If Android backup is on, it may be included in the backup in your Google account | Performance of a contract |
-| **Gameplay analytics** (only if you allow it): levels played, result, duration, moves, coin and booster use, screens visited, ad and purchase steps, ad network and ad revenue, broad groups such as spending range, ads watched and days since installation, app version, platform, country from your region setting, device memory class, app instance ID | Balancing levels, finding bugs and places where players get stuck | Consent |
+| **Save data:** level, stars, coins, lives, boosters, settings, record of purchased items | Keeping your progress. It stays on your device unless you sign in. If Android backup is on, it may be included in the backup in your Google account | Performance of a contract |
+| **Account** (only if you sign in): sign-in method, user ID and a copy of your save, including levels, coins, boosters, decorations, album and purchase transaction IDs. With Google also your email address, name and the address of your profile picture. IP address and device information at sign-in | Signing you in, keeping your progress when you change devices, protecting accounts from abuse | Performance of a contract, legitimate interests for security |
+| **Gameplay analytics** (only if you allow it): levels played, result, duration, progress in the level, time left, moves and their order, undos, extra time, coin and booster use, screens visited, ad and purchase steps, ad network and ad revenue, broad groups such as spending range, ads watched and days since installation, app version, platform, country from your region setting, device memory class, app instance ID | Balancing levels, finding bugs and places where players get stuck | Consent |
 | **Crash reports** (only if you allow it): stack trace, app state at that moment, device model, operating system, a random installation ID | Finding and fixing crashes | Consent |
 | **Remote configuration:** country and language code, time zone, operating system and app version, installation ID | Changing game settings without an update | Legitimate interests |
 | **Purchases:** product, price, currency, transaction ID, receipt, device and app identifiers, device model, operating system, language, country derived from the IP address | Delivering what you bought, preventing fraud, restoring purchases | Performance of a contract |
@@ -40,11 +41,12 @@ We never see your card details; Google Play or Apple takes the payment. We do no
 
 | Company | Role | Policy |
 | --- | --- | --- |
-| Google (Firebase Analytics, Crashlytics, Remote Config) | Analytics, crash reports, remote configuration | [Firebase privacy](https://firebase.google.com/support/privacy) |
+| Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Analytics and the storage and review of its data, crash reports, remote configuration | [Firebase privacy](https://firebase.google.com/support/privacy) |
 | Google (Google Play, ad consent form) | Payments, collecting your consent choice | [Google privacy](https://policies.google.com/privacy) |
+| Google (Google Sign-In, Firebase Authentication, Realtime Database) | Sign-in and the online copy of your progress, only if you sign in. Firebase Authentication processes data in the United States | [Firebase privacy](https://firebase.google.com/support/privacy) |
 | AppLovin (MAX) | Showing and measuring ads. AppLovin may also share data with its own advertising partners | [AppLovin privacy](https://legal.applovin.com/privacy/) |
 | Unity (Unity In-App Purchasing) | Purchase infrastructure and its analytics | [Unity privacy](https://unity.com/legal/privacy-policy) |
-| Apple (iOS version) | Payments | [Apple privacy](https://www.apple.com/legal/privacy/) |
+| Apple | Sign in with Apple, only if you use it; payments in the iOS version | [Apple privacy](https://www.apple.com/legal/privacy/) |
 
 We also share data with authorities where the law requires it. If the game is transferred to another company, the data moves with the protections in this policy and we will announce it beforehand.
 
@@ -55,6 +57,7 @@ These companies may use servers in the United States and other countries. Transf
 | Data | Period |
 | --- | --- |
 | Save data | On your device until you remove the game or its data |
+| Account and online save | Until you delete your account. Google removes sign-in data from its backups within 180 days, and keeps sign-in IP addresses for a few weeks |
 | Gameplay analytics | Up to 14 months |
 | Crash reports | 90 days |
 | Firebase installation ID | Removed from Google's systems within 180 days after we request deletion |
@@ -64,6 +67,7 @@ These companies may use servers in the United States and other countries. Transf
 
 ## 6. Your choices
 
+- **Account:** you can play without signing in. To delete your account, use Delete account in the game's settings or the [data request page](../data-request/#delete).
 - **Analytics:** Settings → Privacy → Analytics. This one setting covers gameplay analytics and crash reports. When you turn it off, no new data is sent and the device's analytics ID is reset.
 - **Personalized ads:** Settings → Privacy → Ad personalization. It is off by default, and you are not treated as having agreed to personalization unless you turn it on. In the EU/EEA, the UK and Switzerland, "Ad privacy options" on the same screen reopens the consent form. Your answer in that form also sets the Analytics choice, which you can change separately.
 - **Advertising ID:** you can delete or reset it in Android settings under Privacy → Ads.
@@ -77,7 +81,7 @@ Depending on where you live, you have some or all of these rights: access, corre
 
 To make a request, use the [data request page](../data-request/) or write to {% include email.html %}. We answer free of charge within 30 days.
 
-The game has no accounts, so we find your analytics records with the **player code** in Settings → Privacy. The code appears if you have allowed analytics. We may ask for more information if needed. If we cannot match any record to you, we will tell you so.
+We find your account by the email address you sign in with. Analytics records are not linked to your account, so we find them with the **player code** in Settings → Privacy. The code appears if you have allowed analytics. We may ask for more information if needed. If we cannot match any record to you, we will tell you so.
 
 If you are not satisfied with our answer, you can complain to your local data protection authority. In Türkiye this is the Personal Data Protection Board (KVKK), in Brazil the ANPD.
 

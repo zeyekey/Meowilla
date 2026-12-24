@@ -20,7 +20,7 @@ El juego es para mayores de 13 años. Si todavía no eres mayor de edad donde vi
 
 Las monedas gatunas, los potenciadores, las vidas, las decoraciones y los artículos similares solo sirven dentro del juego. Recibes el derecho a usarlos en él. No tienen valor en efectivo y no se pueden cambiar por dinero, vender ni transferir a otra persona.
 
-Tu progreso y tus artículos se guardan en tu dispositivo, no en un servidor nuestro. Si desinstalas el juego, borras sus datos o cambias de dispositivo, pueden perderse y es posible que no podamos recuperarlos.
+Tu progreso y tus artículos se guardan en tu dispositivo. Si inicias sesión, también se guarda una copia en tu cuenta. Si juegas sin cuenta y desinstalas el juego, borras sus datos o cambias de dispositivo, pueden perderse y es posible que no podamos recuperarlos. Al eliminar tu cuenta se borra la copia en línea.
 
 ## 4. Compras
 

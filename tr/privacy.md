@@ -16,8 +16,8 @@ Gizlilikle ilgili her konuda: {% include email.html %}
 
 ## 2. Kısaca
 
-- Oyunda hesap yoktur. Adını, e-postanı veya telefonunu sormayız.
-- İlerlemen telefonunda saklanır. Bizim sunucumuz yoktur.
+- Hesap açmadan oynayabilirsin. Google veya Apple ile giriş isteğe bağlıdır ve ilerlemenin bir kopyasını internette saklar.
+- Hesap açmazsan ilerlemen telefonunda kalır.
 - Oynanış analizini ve çökme raporlarını yalnızca izin verirsen toplarız. Ayarlar → Gizlilik'ten istediğin zaman kapatabilirsin.
 - Oyunda reklam ve isteğe bağlı satın alma vardır. Bunları sağlayan şirketler aşağıda yazan verileri işler.
 - Verilerini para karşılığı satmayız.
@@ -26,8 +26,9 @@ Gizlilikle ilgili her konuda: {% include email.html %}
 
 | Veri | Ne için | Hukuki sebep |
 | --- | --- | --- |
-| **Oyun kaydı:** bölüm, yıldız, altın, can, güçlendirici, ayarlar, satın alınanların kaydı | İlerlemeni saklamak. Cihazında kalır, bize gönderilmez. Android yedeklemesi açıksa Google hesabındaki yedeğe girebilir | Sözleşmenin ifası |
-| **Oynanış analizi** (izin verirsen): oynanan bölümler, sonuç, süre, hamle, altın ve güçlendirici kullanımı, gezilen ekranlar, reklam ve satın alma adımları, reklam ağı ve reklam geliri, harcama aralığı, izlenen reklam sayısı ve kurulumdan beri geçen gün gibi genel gruplar, uygulama sürümü, platform, bölge ayarındaki ülke, cihazın bellek sınıfı, uygulama örneği kimliği | Bölüm zorluğunu ayarlamak, hataları ve takılma noktalarını bulmak | Açık rıza |
+| **Oyun kaydı:** bölüm, yıldız, altın, can, güçlendirici, ayarlar, satın alınanların kaydı | İlerlemeni saklamak. Giriş yapmadıkça cihazında kalır. Android yedeklemesi açıksa Google hesabındaki yedeğe girebilir | Sözleşmenin ifası |
+| **Hesap** (giriş yaparsan): giriş yöntemi, kullanıcı kimliği ve oyun kaydının bir kopyası (bölümler, altın, güçlendiriciler, dekorlar, albüm, satın alma işlem numaraları). Google ile girişte ayrıca e-posta adresin, adın ve profil resminin adresi. Giriş sırasındaki IP adresi ve cihaz bilgisi | Giriş yapmanı sağlamak, cihaz değiştirince ilerlemeni korumak, hesapları kötüye kullanıma karşı korumak | Sözleşmenin ifası, güvenlik için meşru menfaat |
+| **Oynanış analizi** (izin verirsen): oynanan bölümler, sonuç, süre, bölümdeki ilerleme, kalan süre, hamleler ve sırası, geri alma, ek süre, altın ve güçlendirici kullanımı, gezilen ekranlar, reklam ve satın alma adımları, reklam ağı ve reklam geliri, harcama aralığı, izlenen reklam sayısı ve kurulumdan beri geçen gün gibi genel gruplar, uygulama sürümü, platform, bölge ayarındaki ülke, cihazın bellek sınıfı, uygulama örneği kimliği | Bölüm zorluğunu ayarlamak, hataları ve takılma noktalarını bulmak | Açık rıza |
 | **Çökme raporları** (izin verirsen): hata izi, uygulamanın o andaki durumu, cihaz modeli, işletim sistemi, rastgele bir kurulum kimliği | Çökmeleri bulup düzeltmek | Açık rıza |
 | **Uzaktan ayar:** ülke ve dil kodu, saat dilimi, işletim sistemi ve uygulama sürümü, kurulum kimliği | Oyun ayarlarını güncelleme yayımlamadan değiştirmek | Meşru menfaat |
 | **Satın alma:** ürün, fiyat, para birimi, işlem kimliği, makbuz, cihaz ve uygulama kimlikleri, cihaz modeli, işletim sistemi, dil, IP adresinden çıkarılan ülke | Satın aldığını teslim etmek, sahte işlemleri önlemek, ürünü geri yüklemek | Sözleşmenin ifası |
@@ -40,11 +41,12 @@ Kart bilgilerini görmeyiz; ödemeyi Google Play veya Apple alır. GPS konumu, r
 
 | Şirket | Görevi | Politikası |
 | --- | --- | --- |
-| Google (Firebase Analytics, Crashlytics, Remote Config) | Analiz, çökme raporu, uzaktan ayar | [Firebase gizlilik](https://firebase.google.com/support/privacy) |
+| Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Analiz, analiz verisinin saklanması ve incelenmesi, çökme raporu, uzaktan ayar | [Firebase gizlilik](https://firebase.google.com/support/privacy) |
 | Google (Google Play, reklam rıza formu) | Ödeme, rıza tercihinin alınması | [Google gizlilik](https://policies.google.com/privacy) |
+| Google (Google ile giriş, Firebase Authentication, Realtime Database) | Yalnızca giriş yaparsan: giriş ve ilerlemenin internetteki kopyası. Firebase Authentication verileri ABD'de işler | [Firebase gizlilik](https://firebase.google.com/support/privacy) |
 | AppLovin (MAX) | Reklam gösterme ve ölçme. AppLovin verileri kendi reklam ortaklarıyla da paylaşabilir | [AppLovin gizlilik](https://legal.applovin.com/privacy/) |
 | Unity (Unity In-App Purchasing) | Satın alma altyapısı ve analizi | [Unity gizlilik](https://unity.com/legal/privacy-policy) |
-| Apple (iOS sürümünde) | Ödeme | [Apple gizlilik](https://www.apple.com/legal/privacy/) |
+| Apple | Kullanırsan Apple ile giriş; iOS sürümünde ödeme | [Apple gizlilik](https://www.apple.com/legal/privacy/) |
 
 Kanun zorunlu kılarsa yetkili makamlarla da paylaşırız. Oyun başka bir şirkete devredilirse veriler bu politikadaki korumayla devredilir ve bunu önceden duyururuz.
 
@@ -55,6 +57,7 @@ Bu şirketlerin sunucuları ABD ve başka ülkelerde olabilir. Yurt dışına ak
 | Veri | Süre |
 | --- | --- |
 | Oyun kaydı | Oyunu veya uygulama verilerini silene kadar cihazında |
+| Hesap ve internetteki oyun kaydı | Hesabını silene kadar. Google, giriş verilerini yedeklerinden en geç 180 günde siler, girişteki IP adreslerini birkaç hafta saklar |
 | Oynanış analizi | En fazla 14 ay |
 | Çökme raporları | 90 gün |
 | Firebase kurulum kimliği | Silinmesini istememizden sonra en fazla 180 gün içinde Google sistemlerinden kaldırılır |
@@ -64,6 +67,7 @@ Bu şirketlerin sunucuları ABD ve başka ülkelerde olabilir. Yurt dışına ak
 
 ## 6. Tercihlerin
 
+- **Hesap:** Giriş yapmadan oynayabilirsin. Hesabını silmek için oyunun ayarlarındaki Hesabı sil seçeneğini veya [veri isteme ve silme sayfasını](../data-request/#delete) kullan.
 - **Analiz:** Ayarlar → Gizlilik → Analiz. Oynanış analizi ve çökme raporları için tek ayardır. Kapatınca yeni veri gönderilmez ve cihazın analiz kimliği sıfırlanır.
 - **Kişiselleştirilmiş reklam:** Ayarlar → Gizlilik → Reklam kişiselleştirme. Kapalı gelir, sen açmadıkça kişiselleştirme için izin vermiş sayılmazsın. AB/AEA, Birleşik Krallık ve İsviçre'de aynı ekrandaki "Reklam gizlilik seçenekleri" rıza formunu yeniden açar. Bu formdaki yanıtın Analiz tercihini de belirler; onu ayrıca değiştirebilirsin.
 - **Reklam kimliği:** Android ayarlarında Gizlilik → Reklamlar bölümünden silebilir veya sıfırlayabilirsin.
@@ -77,7 +81,7 @@ Yaşadığın yere göre verilerine erişme, düzeltme, silme, işlemeyi kısıt
 
 Başvuru yolu: [Veri isteme ve silme sayfası](../data-request/) veya {% include email.html %}. En geç 30 gün içinde ücretsiz yanıtlarız.
 
-Oyunda hesap olmadığı için analiz kaydını Ayarlar → Gizlilik'teki **oyuncu koduyla** buluruz. Kod, analize izin verdiysen görünür. Gerekirse ek bilgi isteyebiliriz. Kaydı seninle eşleştiremezsek bunu sana söyleriz.
+Hesabını giriş yaptığın e-posta adresiyle buluruz. Analiz kayıtları hesabına bağlı değildir; onları Ayarlar → Gizlilik'teki **oyuncu koduyla** buluruz. Kod, analize izin verdiysen görünür. Gerekirse ek bilgi isteyebiliriz. Kaydı seninle eşleştiremezsek bunu sana söyleriz.
 
 Yanıtımızdan memnun kalmazsan Türkiye'de Kişisel Verileri Koruma Kurulu'na, Brezilya'da ANPD'ye, başka ülkelerde yerel veri koruma kurumuna şikâyet edebilirsin.
 

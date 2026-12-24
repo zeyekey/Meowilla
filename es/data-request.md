@@ -6,6 +6,24 @@ permalink: /es/data-request/
 
 Esta página es para quienes quieren ver o borrar sus datos en Meowilla, un juego de Porsuk Games. La [Política de privacidad](../privacy/) explica qué datos se tratan y por qué.
 
+## Elimina tu cuenta y tus datos {#delete}
+
+**En el juego:** abre Ajustes, luego tu cuenta, y elige Eliminar cuenta. Se eliminan tu cuenta y la copia en línea de tu progreso. La partida de tu teléfono se queda hasta que quites el juego o sus datos.
+
+**Sin el juego:** escribe a {% include email.html %} con el asunto «Borrado de datos de Meowilla». No necesitas volver a instalar nada.
+
+- **Si iniciaste sesión con Google,** escribe desde el correo con el que iniciaste sesión.
+- **Si iniciaste sesión con Apple,** indícalo y dinos aproximadamente cuándo lo hiciste por primera vez y a qué nivel llegaste. Apple no nos da tu correo, así que lo necesitamos para encontrar tu cuenta.
+- **Para borrar también los datos de análisis,** añade tu código de jugador. En Ajustes → Privacidad, tócalo para copiarlo. Cópialo antes de desinstalar el juego; cambia al volver a instalarlo. Si nunca permitiste el análisis, no aparece ningún código.
+
+Qué pasa con tus datos:
+
+- **Borramos:** tu cuenta (correo, nombre, dirección de la foto de perfil, ID de usuario), la copia en línea de tu progreso, los registros de análisis que podamos identificar como tuyos y nuestros mensajes contigo.
+- **Conservamos:** los registros fiscales y de pago, durante el tiempo que exija la ley.
+- **Se borran automáticamente:** los informes de fallos, a los 90 días. Google borra los datos de inicio de sesión de sus copias de seguridad en un máximo de 180 días.
+
+El borrado no se puede deshacer. No envíes documentos de identidad, contraseñas ni datos de tarjetas.
+
 ## Lo que puedes hacer ahora mismo {#self-service}
 
 1. **Detener nuevos datos de análisis e informes de fallos:** desactiva Ajustes → Privacidad → Análisis en el juego.
@@ -16,19 +34,10 @@ Esta página es para quienes quieren ver o borrar sus datos en Meowilla, un jueg
 
 Escribe a {% include email.html %} con el asunto «Solicitud de datos de Meowilla» e indica que quieres una copia de tus datos. Incluye:
 
+- El correo con el que inicias sesión, si tienes cuenta
 - **Tu código de jugador:** en Ajustes → Privacidad, tócalo para copiarlo. Si nunca permitiste el análisis, no aparece ningún código; basta con que nos lo digas
 - El número de pedido de la tienda, si se trata de una compra (en Google Play empieza por `GPA.`)
 
-## Pide que borremos tus datos {#delete}
-
-Escribe a la misma dirección con el asunto «Borrado de datos de Meowilla» e incluye la misma información. **Copia el código de jugador antes de desinstalar el juego;** cambia al volver a instalarlo.
-
-- **Borramos:** los registros de análisis que podamos identificar como tuyos y nuestros mensajes contigo.
-- **Conservamos:** los registros fiscales y de pago, durante el tiempo que exija la ley.
-- **Se borran automáticamente:** los informes de fallos, a los 90 días.
-
-No envíes documentos de identidad, contraseñas ni datos de tarjetas.
-
 ## Qué pasa después {#next}
 
-Respondemos gratis en un plazo de 30 días. El juego no tiene cuentas, así que, si no podemos vincular ningún registro contigo, te lo diremos.
+Respondemos gratis en un plazo de 30 días. Si no podemos vincular ninguna cuenta ni registro contigo, te lo diremos.

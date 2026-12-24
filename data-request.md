@@ -6,6 +6,24 @@ permalink: /data-request/
 
 This page is for players who want to see or delete their data in Meowilla, a game by Porsuk Games. The [Privacy Policy](../privacy/) explains what data is processed and why.
 
+## Delete your account and data {#delete}
+
+**In the game:** open Settings, then your account, and choose Delete account. This deletes your account and the online copy of your progress. The save on your phone stays until you remove the game or its data.
+
+**Without the game:** write to {% include email.html %} with the subject "Meowilla data deletion". You do not need to reinstall anything.
+
+- **If you signed in with Google,** write from the email address you signed in with.
+- **If you signed in with Apple,** say so and tell us roughly when you first signed in and which level you reached. Apple does not give us your email address, so we need this to find your account.
+- **To delete analytics data too,** add your player code. In Settings → Privacy, tap it to copy. Copy it before you uninstall the game; it changes when you reinstall. No code is shown if you never allowed analytics.
+
+What happens to your data:
+
+- **We delete:** your account (email address, name, profile picture address, user ID), the online copy of your progress, the analytics records we can identify as yours and our messages with you.
+- **We keep:** tax and payment records, for as long as the law requires.
+- **Deleted automatically:** crash reports, after 90 days. Google removes sign-in data from its backups within 180 days.
+
+Deletion cannot be undone. Do not send an identity document, password or card details.
+
 ## What you can do right away {#self-service}
 
 1. **Stop new analytics data and crash reports:** turn off Settings → Privacy → Analytics in the game.
@@ -16,19 +34,10 @@ This page is for players who want to see or delete their data in Meowilla, a gam
 
 Write to {% include email.html %} with the subject "Meowilla data request" and say that you want a copy of your data. Include:
 
+- The email address you sign in with, if you have an account
 - **Your player code:** in Settings → Privacy, tap it to copy. No code is shown if you never allowed analytics; just tell us so
 - Your store order number if this is about a purchase (on Google Play it starts with `GPA.`)
 
-## Ask us to delete your data {#delete}
-
-Write to the same address with the subject "Meowilla data deletion" and include the same details. **Copy the player code before you uninstall the game;** it changes when you reinstall.
-
-- **We delete:** the analytics records we can identify as yours and our messages with you.
-- **We keep:** tax and payment records, for as long as the law requires.
-- **Deleted automatically:** crash reports, after 90 days.
-
-Do not send an identity document, password or card details.
-
 ## What happens next {#next}
 
-We answer free of charge within 30 days. The game has no accounts, so if we cannot match a record to you, we will tell you.
+We answer free of charge within 30 days. If we cannot match an account or record to you, we will tell you.

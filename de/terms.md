@@ -20,7 +20,7 @@ Das Spiel ist ab 13 Jahren. Bist du an deinem Wohnort noch nicht volljährig, br
 
 Pfotenmünzen, Booster, Leben, Dekorationen und ähnliche Gegenstände funktionieren nur im Spiel. Du erhältst das Recht, sie im Spiel zu nutzen. Sie haben keinen Geldwert und können nicht in Geld umgetauscht, verkauft oder an andere übertragen werden.
 
-Dein Fortschritt und deine Gegenstände werden auf deinem Gerät gespeichert, nicht auf einem Server von uns. Wenn du das Spiel deinstallierst, seine Daten löschst oder das Gerät wechselst, können sie verloren gehen, und wir können sie möglicherweise nicht wiederherstellen.
+Dein Fortschritt und deine Gegenstände werden auf deinem Gerät gespeichert. Wenn du dich anmeldest, liegt eine Kopie auch in deinem Konto. Wenn du ohne Konto spielst und das Spiel deinstallierst, seine Daten löschst oder das Gerät wechselst, können sie verloren gehen, und wir können sie möglicherweise nicht wiederherstellen. Mit deinem Konto wird auch die Online-Kopie gelöscht.
 
 ## 4. Käufe
 

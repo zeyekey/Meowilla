@@ -20,7 +20,7 @@ O jogo é para maiores de 13 anos. Se você ainda não é maior de idade onde mo
 
 Moedas felinas, reforços, vidas, decorações e itens semelhantes só funcionam dentro do jogo. Você recebe o direito de usá-los no jogo. Eles não têm valor em dinheiro e não podem ser trocados por dinheiro, vendidos nem transferidos a outra pessoa.
 
-Seu progresso e seus itens ficam salvos no seu aparelho, não em um servidor nosso. Se você desinstalar o jogo, limpar os dados dele ou trocar de aparelho, eles podem ser perdidos e talvez não possamos recuperá-los.
+Seu progresso e seus itens ficam salvos no seu aparelho. Se você entrar com uma conta, uma cópia também fica nela. Se você jogar sem conta e desinstalar o jogo, limpar os dados dele ou trocar de aparelho, eles podem ser perdidos e talvez não possamos recuperá-los. Excluir sua conta apaga a cópia on-line.
 
 ## 4. Compras
 

@@ -16,8 +16,8 @@ Bei allen Fragen zum Datenschutz: {% include email.html %}
 
 ## 2. Kurz gesagt
 
-- Es gibt keine Konten. Wir fragen nicht nach deinem Namen, deiner E-Mail-Adresse oder Telefonnummer.
-- Dein Fortschritt wird auf deinem Handy gespeichert. Wir betreiben keinen eigenen Server.
+- Du kannst ohne Konto spielen. Die Anmeldung mit Google oder Apple ist freiwillig und speichert eine Kopie deines Fortschritts online.
+- Ohne Konto bleibt dein Fortschritt auf deinem Handy.
 - Spielanalysen und Absturzberichte erfassen wir nur, wenn du es erlaubst. Du kannst das jederzeit unter Einstellungen → Datenschutz abschalten.
 - Das Spiel enthält Werbung und freiwillige Käufe. Die Anbieter dahinter verarbeiten die unten genannten Daten.
 - Wir verkaufen deine Daten nicht gegen Geld.
@@ -26,8 +26,9 @@ Bei allen Fragen zum Datenschutz: {% include email.html %}
 
 | Daten | Zweck | Rechtsgrundlage |
 | --- | --- | --- |
-| **Spielstand:** Level, Sterne, Münzen, Leben, Booster, Einstellungen, gekaufte Artikel | Deinen Fortschritt behalten. Er bleibt auf deinem Gerät und wird nicht an uns gesendet. Ist die Android-Sicherung aktiv, kann er in der Sicherung deines Google-Kontos enthalten sein | Vertragserfüllung |
-| **Spielanalyse** (nur mit deiner Erlaubnis): gespielte Level, Ergebnis, Dauer, Züge, Einsatz von Münzen und Boostern, besuchte Bildschirme, Schritte bei Werbung und Käufen, Werbenetzwerk und Werbeeinnahmen, grobe Gruppen wie Ausgabenbereich, angesehene Werbung und Tage seit der Installation, App-Version, Plattform, Land aus deiner Regionseinstellung, Speicherklasse des Geräts, App-Instanz-ID | Level abstimmen, Fehler und schwierige Stellen finden | Einwilligung |
+| **Spielstand:** Level, Sterne, Münzen, Leben, Booster, Einstellungen, gekaufte Artikel | Deinen Fortschritt behalten. Er bleibt auf deinem Gerät, solange du dich nicht anmeldest. Ist die Android-Sicherung aktiv, kann er in der Sicherung deines Google-Kontos enthalten sein | Vertragserfüllung |
+| **Konto** (nur wenn du dich anmeldest): Anmeldemethode, Nutzer-ID und eine Kopie deines Spielstands mit Leveln, Münzen, Boostern, Dekorationen, Album und Transaktions-IDs deiner Käufe. Bei Google auch deine E-Mail-Adresse, dein Name und die Adresse deines Profilbilds. IP-Adresse und Gerätedaten bei der Anmeldung | Dich anmelden, deinen Fortschritt beim Gerätewechsel erhalten, Konten vor Missbrauch schützen | Vertragserfüllung, für die Sicherheit berechtigtes Interesse |
+| **Spielanalyse** (nur mit deiner Erlaubnis): gespielte Level, Ergebnis, Dauer, Fortschritt im Level, Restzeit, Züge und ihre Reihenfolge, rückgängig gemachte Züge, Extrazeit, Einsatz von Münzen und Boostern, besuchte Bildschirme, Schritte bei Werbung und Käufen, Werbenetzwerk und Werbeeinnahmen, grobe Gruppen wie Ausgabenbereich, angesehene Werbung und Tage seit der Installation, App-Version, Plattform, Land aus deiner Regionseinstellung, Speicherklasse des Geräts, App-Instanz-ID | Level abstimmen, Fehler und schwierige Stellen finden | Einwilligung |
 | **Absturzberichte** (nur mit deiner Erlaubnis): Fehlerprotokoll, Zustand der App in diesem Moment, Gerätemodell, Betriebssystem, eine zufällige Installations-ID | Abstürze finden und beheben | Einwilligung |
 | **Fernkonfiguration:** Länder- und Sprachcode, Zeitzone, Version von Betriebssystem und App, Installations-ID | Spieleinstellungen ohne Update ändern | Berechtigtes Interesse |
 | **Käufe:** Produkt, Preis, Währung, Transaktions-ID, Beleg, Geräte- und App-Kennungen, Gerätemodell, Betriebssystem, Sprache, aus der IP-Adresse abgeleitetes Land | Gekauftes liefern, Betrug verhindern, Käufe wiederherstellen | Vertragserfüllung |
@@ -40,11 +41,12 @@ Deine Kartendaten sehen wir nie; die Zahlung läuft über Google Play oder Apple
 
 | Unternehmen | Aufgabe | Erklärung |
 | --- | --- | --- |
-| Google (Firebase Analytics, Crashlytics, Remote Config) | Analyse, Absturzberichte, Fernkonfiguration | [Datenschutz bei Firebase](https://firebase.google.com/support/privacy) |
+| Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Analyse sowie Speicherung und Auswertung ihrer Daten, Absturzberichte, Fernkonfiguration | [Datenschutz bei Firebase](https://firebase.google.com/support/privacy) |
 | Google (Google Play, Einwilligungsformular für Werbung) | Zahlungen, Erfassung deiner Einwilligungsentscheidung | [Datenschutz bei Google](https://policies.google.com/privacy) |
+| Google (Google-Anmeldung, Firebase Authentication, Realtime Database) | Anmeldung und Online-Kopie deines Fortschritts, nur wenn du dich anmeldest. Firebase Authentication verarbeitet Daten in den USA | [Datenschutz bei Firebase](https://firebase.google.com/support/privacy) |
 | AppLovin (MAX) | Werbung zeigen und messen. AppLovin kann Daten auch an eigene Werbepartner weitergeben | [Datenschutz bei AppLovin](https://legal.applovin.com/privacy/) |
 | Unity (Unity In-App Purchasing) | Technik für Käufe und deren Analyse | [Datenschutz bei Unity](https://unity.com/legal/privacy-policy) |
-| Apple (iOS-Version) | Zahlungen | [Datenschutz bei Apple](https://www.apple.com/legal/privacy/) |
+| Apple | Anmeldung mit Apple, nur wenn du sie nutzt; Zahlungen in der iOS-Version | [Datenschutz bei Apple](https://www.apple.com/legal/privacy/) |
 
 Wir geben Daten außerdem an Behörden weiter, wenn das Gesetz es verlangt. Wird das Spiel an ein anderes Unternehmen übertragen, gehen die Daten mit dem Schutz dieser Erklärung über, und wir kündigen das vorher an.
 
@@ -55,6 +57,7 @@ Diese Unternehmen können Server in den USA und anderen Ländern nutzen. Für Ü
 | Daten | Dauer |
 | --- | --- |
 | Spielstand | Auf deinem Gerät, bis du das Spiel oder seine Daten entfernst |
+| Konto und Online-Spielstand | Bis du dein Konto löschst. Google entfernt Anmeldedaten innerhalb von 180 Tagen aus seinen Sicherungen und speichert IP-Adressen der Anmeldung einige Wochen |
 | Spielanalyse | Bis zu 14 Monate |
 | Absturzberichte | 90 Tage |
 | Firebase-Installations-ID | Innerhalb von 180 Tagen, nachdem wir die Löschung verlangt haben, aus Googles Systemen entfernt |
@@ -64,6 +67,7 @@ Diese Unternehmen können Server in den USA und anderen Ländern nutzen. Für Ü
 
 ## 6. Deine Wahlmöglichkeiten
 
+- **Konto:** Du kannst ohne Anmeldung spielen. Zum Löschen deines Kontos nutze „Konto löschen“ in den Einstellungen des Spiels oder die [Seite für Datenanfragen](../data-request/#delete).
 - **Analyse:** Einstellungen → Datenschutz → Analyse. Diese eine Einstellung gilt für Spielanalyse und Absturzberichte. Wenn du sie ausschaltest, werden keine neuen Daten gesendet und die Analyse-ID des Geräts wird zurückgesetzt.
 - **Personalisierte Werbung:** Einstellungen → Datenschutz → Personalisierte Werbung. Sie ist standardmäßig aus, und ohne dein Einschalten gilt die Personalisierung nicht als erlaubt. In der EU/im EWR, im Vereinigten Königreich und in der Schweiz öffnet „Werbedatenschutz“ auf demselben Bildschirm das Einwilligungsformular erneut. Deine Antwort dort legt auch die Einstellung „Analyse“ fest, die du getrennt ändern kannst.
 - **Werbe-ID:** In den Android-Einstellungen unter Datenschutz → Werbung kannst du sie löschen oder zurücksetzen.
@@ -77,7 +81,7 @@ Je nach Wohnort hast du alle oder einige dieser Rechte: Auskunft, Berichtigung, 
 
 Nutze für eine Anfrage die [Seite für Datenanfragen](../data-request/) oder schreib an {% include email.html %}. Wir antworten kostenlos innerhalb von 30 Tagen.
 
-Das Spiel hat keine Konten, deshalb finden wir deine Analysedaten über den **Spielercode** unter Einstellungen → Datenschutz. Der Code erscheint, wenn du die Analyse erlaubt hast. Bei Bedarf bitten wir um weitere Angaben.
+Dein Konto finden wir über die E-Mail-Adresse, mit der du dich anmeldest. Analysedaten sind nicht mit deinem Konto verknüpft, deshalb finden wir sie über den **Spielercode** unter Einstellungen → Datenschutz. Der Code erscheint, wenn du die Analyse erlaubt hast. Bei Bedarf bitten wir um weitere Angaben.
 
 Können wir dir keine Daten zuordnen, sagen wir dir das.
 

@@ -20,7 +20,7 @@ The game is for ages 13 and over. If you are not yet an adult where you live, yo
 
 Paw coins, boosters, lives, decorations and similar items work only inside the game. You receive a right to use them in the game. They have no cash value and cannot be exchanged for money, sold or transferred to someone else.
 
-Your progress and items are stored on your device, not on a server of ours. If you uninstall the game, clear its data or change devices, they may be lost and we may be unable to bring them back.
+Your progress and items are stored on your device. If you sign in, a copy is also kept with your account. If you play without an account and uninstall the game, clear its data or change devices, they may be lost and we may be unable to bring them back. Deleting your account deletes the online copy.
 
 ## 4. Purchases
 
