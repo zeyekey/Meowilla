@@ -32,7 +32,7 @@ Bei allen Fragen zum Datenschutz: {% include email.html %}
 | **Absturzberichte** (nur mit deiner Erlaubnis): Fehlerprotokoll, Zustand der App in diesem Moment, Gerätemodell, Betriebssystem, eine zufällige Installations-ID | Abstürze finden und beheben | Einwilligung |
 | **Fernkonfiguration:** Länder- und Sprachcode, Zeitzone, Version von Betriebssystem und App, Installations-ID | Spieleinstellungen ohne Update ändern | Berechtigtes Interesse |
 | **Käufe:** Produkt, Preis, Währung, Transaktions-ID, Beleg, Geräte- und App-Kennungen, Gerätemodell, Betriebssystem, Sprache, aus der IP-Adresse abgeleitetes Land | Gekauftes liefern, Betrug verhindern, Käufe wiederherstellen | Vertragserfüllung |
-| **Werbung:** Werbe-ID und andere Gerätekennungen, IP-Adresse und der daraus abgeleitete ungefähre Standort, Geräte- und Netzwerkdaten, Interaktionen mit Werbung, deine Einwilligungsentscheidung | Werbung zeigen und messen, Betrug verhindern und, wenn du es erlaubst, Werbung personalisieren | Einwilligung für die Personalisierung, sonst berechtigtes Interesse. In der EU/im EWR, im Vereinigten Königreich und in der Schweiz gilt deine Auswahl im Einwilligungsformular für Werbung |
+| **Werbung:** Werbe-ID, App-Set-ID und andere Gerätekennungen, IP-Adresse und der daraus abgeleitete ungefähre Standort, Geräte-, Netzwerk- und Leistungsdaten, Interaktionen mit Werbung, deine Einwilligungsentscheidung | Werbung zeigen und messen, Betrug verhindern und, wenn du es erlaubst, Werbung personalisieren | Einwilligung für die Personalisierung, sonst berechtigtes Interesse. In der EU/im EWR, im Vereinigten Königreich und in der Schweiz gilt deine Auswahl im Einwilligungsformular für Werbung |
 | **Nachrichten:** deine E-Mail-Adresse und was du uns schreibst | Dein Problem lösen, eine Datenanfrage beantworten | Bearbeitung deiner Anfrage, rechtliche Verpflichtung |
 
 Deine Kartendaten sehen wir nie; die Zahlung läuft über Google Play oder Apple. Wir verlangen keinen Zugriff auf GPS-Standort, Kontakte, Fotos, Mikrofon oder Kamera.
@@ -44,7 +44,7 @@ Deine Kartendaten sehen wir nie; die Zahlung läuft über Google Play oder Apple
 | Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Analyse sowie Speicherung und Auswertung ihrer Daten, Absturzberichte, Fernkonfiguration | [Datenschutz bei Firebase](https://firebase.google.com/support/privacy) |
 | Google (Google Play, Einwilligungsformular für Werbung) | Zahlungen, Erfassung deiner Einwilligungsentscheidung | [Datenschutz bei Google](https://policies.google.com/privacy) |
 | Google (Google-Anmeldung, Firebase Authentication, Realtime Database) | Anmeldung und Online-Kopie deines Fortschritts, nur wenn du dich anmeldest. Firebase Authentication verarbeitet Daten in den USA | [Datenschutz bei Firebase](https://firebase.google.com/support/privacy) |
-| AppLovin (MAX) | Werbung zeigen und messen. AppLovin kann Daten auch an eigene Werbepartner weitergeben | [Datenschutz bei AppLovin](https://legal.applovin.com/privacy/) |
+| Google (AdMob) | Werbung zeigen und messen. Google kann Daten auch an seine Werbepartner weitergeben | [Wie Google Daten aus Apps nutzt](https://policies.google.com/technologies/partner-sites) |
 | Unity (Unity In-App Purchasing) | Technik für Käufe und deren Analyse | [Datenschutz bei Unity](https://unity.com/legal/privacy-policy) |
 | Apple | Anmeldung mit Apple, nur wenn du sie nutzt; Zahlungen in der iOS-Version | [Datenschutz bei Apple](https://www.apple.com/legal/privacy/) |
 
@@ -62,7 +62,7 @@ Diese Unternehmen können Server in den USA und anderen Ländern nutzen. Für Ü
 | Absturzberichte | 90 Tage |
 | Firebase-Installations-ID | Innerhalb von 180 Tagen, nachdem wir die Löschung verlangt haben, aus Googles Systemen entfernt |
 | Kaufdaten | Nach den Fristen von Google Play, Apple und Unity; Steuerunterlagen so lange, wie das Gesetz es verlangt |
-| Werbedaten | Laut AppLovin in der Regel bis zu 2 Jahre |
+| Werbedaten | Laut [Google](https://policies.google.com/technologies/retention) wird ein Teil der IP-Adresse nach 9 Monaten aus Werbeprotokollen entfernt, Cookie-Informationen nach 18 Monaten |
 | Nachrichten | 2 Jahre nach Abschluss der Anfrage |
 
 ## 6. Deine Wahlmöglichkeiten
@@ -71,7 +71,7 @@ Diese Unternehmen können Server in den USA und anderen Ländern nutzen. Für Ü
 - **Analyse:** Einstellungen → Datenschutz → Analyse. Diese eine Einstellung gilt für Spielanalyse und Absturzberichte. Wenn du sie ausschaltest, werden keine neuen Daten gesendet und die Analyse-ID des Geräts wird zurückgesetzt.
 - **Personalisierte Werbung:** Einstellungen → Datenschutz → Personalisierte Werbung. Sie ist standardmäßig aus, und ohne dein Einschalten gilt die Personalisierung nicht als erlaubt. In der EU/im EWR, im Vereinigten Königreich und in der Schweiz öffnet „Werbedatenschutz“ auf demselben Bildschirm das Einwilligungsformular erneut. Deine Antwort dort legt auch die Einstellung „Analyse“ fest, die du getrennt ändern kannst.
 - **Werbe-ID:** In den Android-Einstellungen unter Datenschutz → Werbung kannst du sie löschen oder zurücksetzen.
-- **Daten bei AppLovin:** Mit den Werkzeugen in der [Erklärung](https://legal.applovin.com/privacy/) von AppLovin kannst du Daten zu deiner Werbe-ID ansehen und löschen.
+- **Werbedaten bei Google:** In [„Mein Anzeigen-Center“](https://myadcenter.google.com/) kannst du die Personalisierung von Werbung für dein Google-Konto verwalten.
 
 Auch ohne Personalisierung siehst du Werbung. Ein Nein hindert dich nie am Spielen.
 

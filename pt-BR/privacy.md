@@ -32,7 +32,7 @@ Para qualquer dúvida sobre privacidade: {% include email.html %}
 | **Relatórios de falhas** (só se você permitir): rastreamento do erro, estado do app naquele momento, modelo do aparelho, sistema operacional, um ID de instalação aleatório | Encontrar e corrigir falhas | Consentimento |
 | **Configuração remota:** código de país e idioma, fuso horário, versão do sistema operacional e do app, ID de instalação | Mudar ajustes do jogo sem publicar uma atualização | Legítimo interesse |
 | **Compras:** produto, preço, moeda, ID da transação, recibo, identificadores do aparelho e do app, modelo do aparelho, sistema operacional, idioma, país obtido a partir do endereço IP | Entregar o que você comprou, prevenir fraudes, restaurar compras | Execução de contrato |
-| **Publicidade:** ID de publicidade e outros identificadores do aparelho, endereço IP e a localização aproximada obtida a partir dele, informações do aparelho e da rede, interações com anúncios, sua escolha de consentimento | Exibir e medir anúncios, prevenir fraudes e, se você permitir, personalizar anúncios | Consentimento para a personalização; legítimo interesse para o restante. Na UE/EEE, no Reino Unido e na Suíça vale sua escolha no formulário de consentimento de anúncios |
+| **Publicidade:** ID de publicidade, ID do conjunto de apps e outros identificadores do aparelho, endereço IP e a localização aproximada obtida a partir dele, informações do aparelho, da rede e de desempenho, interações com anúncios, sua escolha de consentimento | Exibir e medir anúncios, prevenir fraudes e, se você permitir, personalizar anúncios | Consentimento para a personalização; legítimo interesse para o restante. Na UE/EEE, no Reino Unido e na Suíça vale sua escolha no formulário de consentimento de anúncios |
 | **Mensagens:** seu e-mail e o que você nos escreve | Resolver seu problema, responder a uma solicitação de dados | Atender à sua solicitação, obrigação legal |
 
 Nunca vemos os dados do seu cartão; o pagamento é feito pelo Google Play ou pela Apple. Não pedimos acesso à localização por GPS, aos contatos, às fotos, ao microfone nem à câmera.
@@ -44,7 +44,7 @@ Nunca vemos os dados do seu cartão; o pagamento é feito pelo Google Play ou pe
 | Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Análise e armazenamento e consulta dos seus dados, relatórios de falhas, configuração remota | [Privacidade do Firebase](https://firebase.google.com/support/privacy) |
 | Google (Google Play, formulário de consentimento de anúncios) | Pagamentos, registro da sua escolha de consentimento | [Privacidade do Google](https://policies.google.com/privacy) |
 | Google (login com o Google, Firebase Authentication, Realtime Database) | Login e cópia on-line do seu progresso, só se você entrar. O Firebase Authentication trata os dados nos Estados Unidos | [Privacidade do Firebase](https://firebase.google.com/support/privacy) |
-| AppLovin (MAX) | Exibir e medir anúncios. A AppLovin também pode compartilhar dados com seus próprios parceiros de publicidade | [Privacidade da AppLovin](https://legal.applovin.com/privacy/) |
+| Google (AdMob) | Exibir e medir anúncios. O Google também pode compartilhar dados com seus parceiros de publicidade | [Como o Google usa dados de apps](https://policies.google.com/technologies/partner-sites) |
 | Unity (Unity In-App Purchasing) | Infraestrutura de compras e sua análise | [Privacidade da Unity](https://unity.com/legal/privacy-policy) |
 | Apple | Login com a Apple, só se você usar; pagamentos na versão para iOS | [Privacidade da Apple](https://www.apple.com/legal/privacy/) |
 
@@ -62,7 +62,7 @@ Essas empresas podem usar servidores nos Estados Unidos e em outros países. As 
 | Relatórios de falhas | 90 dias |
 | ID de instalação do Firebase | Removido dos sistemas do Google em até 180 dias depois que pedimos a exclusão |
 | Registros de compra | Os prazos do Google Play, da Apple e da Unity; registros fiscais pelo tempo que a lei exigir |
-| Dados de publicidade | Normalmente até 2 anos, segundo a política da AppLovin |
+| Dados de publicidade | Segundo o [Google](https://policies.google.com/technologies/retention), parte do endereço IP é removida dos registros de anúncios após 9 meses e as informações de cookies, após 18 meses |
 | Mensagens | 2 anos após o encerramento da solicitação |
 
 ## 6. Suas escolhas
@@ -71,7 +71,7 @@ Essas empresas podem usar servidores nos Estados Unidos e em outros países. As 
 - **Análise:** Configurações → Privacidade → Análise. Este único ajuste vale para a análise de jogo e os relatórios de falhas. Ao desativar, nenhum dado novo é enviado e o ID de análise do aparelho é redefinido.
 - **Anúncios personalizados:** Configurações → Privacidade → Anúncios personalizados. Vem desativado, e você só é considerado como tendo aceitado a personalização se ativar. Na UE/EEE, no Reino Unido e na Suíça, "Privacidade de anúncios" na mesma tela reabre o formulário de consentimento. Sua resposta nesse formulário também define a opção de Análise, que você pode mudar separadamente.
 - **ID de publicidade:** você pode excluir ou redefinir nas configurações do Android, em Privacidade → Anúncios.
-- **Dados da AppLovin:** as ferramentas da [política](https://legal.applovin.com/privacy/) da AppLovin permitem ver e excluir dados ligados ao seu ID de publicidade.
+- **Dados de publicidade do Google:** na [Minha Central de Anúncios](https://myadcenter.google.com/) você pode gerenciar a personalização de anúncios da sua conta Google.
 
 Você continuará vendo anúncios com a personalização desativada. Dizer não nunca impede você de jogar.
 

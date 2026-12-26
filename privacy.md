@@ -32,7 +32,7 @@ For any privacy question: {% include email.html %}
 | **Crash reports** (only if you allow it): stack trace, app state at that moment, device model, operating system, a random installation ID | Finding and fixing crashes | Consent |
 | **Remote configuration:** country and language code, time zone, operating system and app version, installation ID | Changing game settings without an update | Legitimate interests |
 | **Purchases:** product, price, currency, transaction ID, receipt, device and app identifiers, device model, operating system, language, country derived from the IP address | Delivering what you bought, preventing fraud, restoring purchases | Performance of a contract |
-| **Advertising:** advertising ID and other device identifiers, IP address and the approximate location derived from it, device and network information, ad interactions, your consent choice | Showing and measuring ads, preventing fraud and, if you allow it, personalizing ads | Consent for personalization, legitimate interests for the rest. In the EU/EEA, the UK and Switzerland, your choice in the ad consent form applies |
+| **Advertising:** advertising ID, app set ID and other device identifiers, IP address and the approximate location derived from it, device, network and performance information, ad interactions, your consent choice | Showing and measuring ads, preventing fraud and, if you allow it, personalizing ads | Consent for personalization, legitimate interests for the rest. In the EU/EEA, the UK and Switzerland, your choice in the ad consent form applies |
 | **Messages:** your email address and what you write to us | Solving your problem, answering a data request | Fulfilling your request, legal obligation |
 
 We never see your card details; Google Play or Apple takes the payment. We do not ask for GPS location, contacts, photos, microphone or camera access.
@@ -44,7 +44,7 @@ We never see your card details; Google Play or Apple takes the payment. We do no
 | Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Analytics and the storage and review of its data, crash reports, remote configuration | [Firebase privacy](https://firebase.google.com/support/privacy) |
 | Google (Google Play, ad consent form) | Payments, collecting your consent choice | [Google privacy](https://policies.google.com/privacy) |
 | Google (Google Sign-In, Firebase Authentication, Realtime Database) | Sign-in and the online copy of your progress, only if you sign in. Firebase Authentication processes data in the United States | [Firebase privacy](https://firebase.google.com/support/privacy) |
-| AppLovin (MAX) | Showing and measuring ads. AppLovin may also share data with its own advertising partners | [AppLovin privacy](https://legal.applovin.com/privacy/) |
+| Google (AdMob) | Showing and measuring ads. Google may also share data with its advertising partners | [How Google uses data from apps](https://policies.google.com/technologies/partner-sites) |
 | Unity (Unity In-App Purchasing) | Purchase infrastructure and its analytics | [Unity privacy](https://unity.com/legal/privacy-policy) |
 | Apple | Sign in with Apple, only if you use it; payments in the iOS version | [Apple privacy](https://www.apple.com/legal/privacy/) |
 
@@ -62,7 +62,7 @@ These companies may use servers in the United States and other countries. Transf
 | Crash reports | 90 days |
 | Firebase installation ID | Removed from Google's systems within 180 days after we request deletion |
 | Purchase records | The periods set by Google Play, Apple and Unity; tax records for as long as the law requires |
-| Advertising data | Typically up to 2 years, according to AppLovin's policy |
+| Advertising data | According to [Google](https://policies.google.com/technologies/retention), part of the IP address is removed from ad logs after 9 months and cookie information after 18 months |
 | Messages | 2 years after the request is closed |
 
 ## 6. Your choices
@@ -71,7 +71,7 @@ These companies may use servers in the United States and other countries. Transf
 - **Analytics:** Settings → Privacy → Analytics. This one setting covers gameplay analytics and crash reports. When you turn it off, no new data is sent and the device's analytics ID is reset.
 - **Personalized ads:** Settings → Privacy → Ad personalization. It is off by default, and you are not treated as having agreed to personalization unless you turn it on. In the EU/EEA, the UK and Switzerland, "Ad privacy options" on the same screen reopens the consent form. Your answer in that form also sets the Analytics choice, which you can change separately.
 - **Advertising ID:** you can delete or reset it in Android settings under Privacy → Ads.
-- **AppLovin data:** the tools in AppLovin's [policy](https://legal.applovin.com/privacy/) let you view and delete data linked to your advertising ID.
+- **Google's ad data:** in [My Ad Center](https://myadcenter.google.com/) you can manage ad personalization for your Google account.
 
 You will still see ads with personalization off. Saying no never stops you from playing.
 

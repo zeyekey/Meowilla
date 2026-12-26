@@ -32,7 +32,7 @@ Gizlilikle ilgili her konuda: {% include email.html %}
 | **Çökme raporları** (izin verirsen): hata izi, uygulamanın o andaki durumu, cihaz modeli, işletim sistemi, rastgele bir kurulum kimliği | Çökmeleri bulup düzeltmek | Açık rıza |
 | **Uzaktan ayar:** ülke ve dil kodu, saat dilimi, işletim sistemi ve uygulama sürümü, kurulum kimliği | Oyun ayarlarını güncelleme yayımlamadan değiştirmek | Meşru menfaat |
 | **Satın alma:** ürün, fiyat, para birimi, işlem kimliği, makbuz, cihaz ve uygulama kimlikleri, cihaz modeli, işletim sistemi, dil, IP adresinden çıkarılan ülke | Satın aldığını teslim etmek, sahte işlemleri önlemek, ürünü geri yüklemek | Sözleşmenin ifası |
-| **Reklam:** reklam kimliği ve diğer cihaz kimlikleri, IP adresi ve ondan çıkarılan yaklaşık konum, cihaz ve ağ bilgisi, reklamla etkileşim, rıza tercihin | Reklam göstermek, ölçmek, sahteciliği önlemek; izin verdiysen kişiselleştirmek | Kişiselleştirme için açık rıza, diğerleri için meşru menfaat. AB/AEA, Birleşik Krallık ve İsviçre'de reklam rıza formundaki seçimin geçerlidir |
+| **Reklam:** reklam kimliği, uygulama grubu kimliği ve diğer cihaz kimlikleri, IP adresi ve ondan çıkarılan yaklaşık konum, cihaz, ağ ve performans bilgisi, reklamla etkileşim, rıza tercihin | Reklam göstermek, ölçmek, sahteciliği önlemek; izin verdiysen kişiselleştirmek | Kişiselleştirme için açık rıza, diğerleri için meşru menfaat. AB/AEA, Birleşik Krallık ve İsviçre'de reklam rıza formundaki seçimin geçerlidir |
 | **Yazışmalar:** e-posta adresin ve yazdıkların | Sorunu çözmek, veri talebini yanıtlamak | Talebini yerine getirmek, hukuki yükümlülük |
 
 Kart bilgilerini görmeyiz; ödemeyi Google Play veya Apple alır. GPS konumu, rehber, fotoğraf, mikrofon veya kamera verisi istemeyiz.
@@ -44,7 +44,7 @@ Kart bilgilerini görmeyiz; ödemeyi Google Play veya Apple alır. GPS konumu, r
 | Google (Firebase Analytics, Crashlytics, Remote Config, BigQuery, Looker Studio) | Analiz, analiz verisinin saklanması ve incelenmesi, çökme raporu, uzaktan ayar | [Firebase gizlilik](https://firebase.google.com/support/privacy) |
 | Google (Google Play, reklam rıza formu) | Ödeme, rıza tercihinin alınması | [Google gizlilik](https://policies.google.com/privacy) |
 | Google (Google ile giriş, Firebase Authentication, Realtime Database) | Yalnızca giriş yaparsan: giriş ve ilerlemenin internetteki kopyası. Firebase Authentication verileri ABD'de işler | [Firebase gizlilik](https://firebase.google.com/support/privacy) |
-| AppLovin (MAX) | Reklam gösterme ve ölçme. AppLovin verileri kendi reklam ortaklarıyla da paylaşabilir | [AppLovin gizlilik](https://legal.applovin.com/privacy/) |
+| Google (AdMob) | Reklam gösterme ve ölçme. Google verileri kendi reklam ortaklarıyla da paylaşabilir | [Google uygulamalardan gelen verileri nasıl kullanır](https://policies.google.com/technologies/partner-sites) |
 | Unity (Unity In-App Purchasing) | Satın alma altyapısı ve analizi | [Unity gizlilik](https://unity.com/legal/privacy-policy) |
 | Apple | Kullanırsan Apple ile giriş; iOS sürümünde ödeme | [Apple gizlilik](https://www.apple.com/legal/privacy/) |
 
@@ -62,7 +62,7 @@ Bu şirketlerin sunucuları ABD ve başka ülkelerde olabilir. Yurt dışına ak
 | Çökme raporları | 90 gün |
 | Firebase kurulum kimliği | Silinmesini istememizden sonra en fazla 180 gün içinde Google sistemlerinden kaldırılır |
 | Satın alma kayıtları | Google Play, Apple ve Unity'nin kendi süreleri; vergi kayıtları kanuni süre boyunca |
-| Reklam verisi | AppLovin'in politikasına göre genellikle en fazla 2 yıl |
+| Reklam verisi | [Google'a](https://policies.google.com/technologies/retention) göre reklam kayıtlarından IP adresinin bir bölümü 9 ay, çerez bilgileri 18 ay sonra kaldırılır |
 | Yazışmalar | Talep kapandıktan sonra 2 yıl |
 
 ## 6. Tercihlerin
@@ -71,7 +71,7 @@ Bu şirketlerin sunucuları ABD ve başka ülkelerde olabilir. Yurt dışına ak
 - **Analiz:** Ayarlar → Gizlilik → Analiz. Oynanış analizi ve çökme raporları için tek ayardır. Kapatınca yeni veri gönderilmez ve cihazın analiz kimliği sıfırlanır.
 - **Kişiselleştirilmiş reklam:** Ayarlar → Gizlilik → Reklam kişiselleştirme. Kapalı gelir, sen açmadıkça kişiselleştirme için izin vermiş sayılmazsın. AB/AEA, Birleşik Krallık ve İsviçre'de aynı ekrandaki "Reklam gizlilik seçenekleri" rıza formunu yeniden açar. Bu formdaki yanıtın Analiz tercihini de belirler; onu ayrıca değiştirebilirsin.
 - **Reklam kimliği:** Android ayarlarında Gizlilik → Reklamlar bölümünden silebilir veya sıfırlayabilirsin.
-- **AppLovin verileri:** AppLovin'in [politikasındaki](https://legal.applovin.com/privacy/) araçlarla reklam kimliğine bağlı verileri görebilir ve silebilirsin.
+- **Google'daki reklam verileri:** [Reklam Merkezim](https://myadcenter.google.com/) sayfasında Google hesabının reklam kişiselleştirmesini yönetebilirsin.
 
 Kişiselleştirmeyi kapatsan da reklam görürsün. İzin vermemen oyunu oynamanı engellemez.
 

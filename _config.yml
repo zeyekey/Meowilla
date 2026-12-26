@@ -6,7 +6,7 @@ description: Meowilla by Porsuk Games
 legal_name: "Zeynep KURT"
 address: "Tepebaşı, Eskişehir, Türkiye"
 contact_email: "porsukgamesofficial@gmail.com"
-effective_date: "2026-12-25" # YYYY-MM-DD
+effective_date: "2026-12-26" # YYYY-MM-DD
 
 exclude:
   - README.md
